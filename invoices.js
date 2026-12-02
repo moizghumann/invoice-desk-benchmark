@@ -5,3 +5,5 @@ export const invoices = [
   { id: 'INV-003', customer: 'Orbit Works', due: '2026-12-10', status: 'open', cents: 1570 },
   { id: 'INV-004', customer: 'Cedar Co', due: '2026-11-28', status: 'paid', cents: 8000 },
 ];
+
+export const isOverdue = invoice => invoice.status !== 'paid' && invoice.due < TODAY;
